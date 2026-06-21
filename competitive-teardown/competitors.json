@@ -1,0 +1,61 @@
+{
+  "category": "Project Management Tools",
+  "features": [
+    "Kanban boards",
+    "Time tracking",
+    "Gantt charts",
+    "API access",
+    "Free tier",
+    "SSO"
+  ],
+  "competitors": [
+    {
+      "name": "Acme",
+      "pricing": "$10/user/mo",
+      "features": {
+        "Kanban boards": true,
+        "Time tracking": false,
+        "Gantt charts": true,
+        "API access": true,
+        "Free tier": true,
+        "SSO": false
+      }
+    },
+    {
+      "name": "Bolt",
+      "pricing": "$8/user/mo",
+      "features": {
+        "Kanban boards": true,
+        "Time tracking": "partial",
+        "Gantt charts": false,
+        "API access": true,
+        "Free tier": false,
+        "SSO": "Enterprise plan only"
+      }
+    },
+    {
+      "name": "Cinder",
+      "pricing": "$15/user/mo",
+      "features": {
+        "Kanban boards": true,
+        "Time tracking": true,
+        "Gantt charts": true,
+        "API access": true,
+        "Free tier": false,
+        "SSO": true
+      }
+    },
+    {
+      "name": "Drift",
+      "pricing": "Free / $5/user/mo",
+      "features": {
+        "Kanban boards": true,
+        "Time tracking": false,
+        "Gantt charts": false,
+        "API access": false,
+        "Free tier": true,
+        "SSO": false
+      }
+    }
+  ]
+}
