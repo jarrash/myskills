@@ -1,0 +1,8 @@
+{
+  "name": "acme-saas",
+  "description": "Acme — a subscription SaaS for managing widgets.",
+  "stack": "next",
+  "features": ["auth", "billing", "database", "email"],
+  "packageManager": "npm",
+  "outputDir": "./generated"
+}

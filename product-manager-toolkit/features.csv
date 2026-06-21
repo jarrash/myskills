@@ -1,0 +1,9 @@
+feature,reach,impact,confidence,effort
+One-click CSV export,1200,1,80,2
+Dark mode,3000,0.5,90,3
+SSO / SAML login,400,2,70,8
+In-app onboarding checklist,2500,1,80,4
+Mobile push notifications,5000,2,50,10
+Bulk edit in data grid,800,1,90,3
+Advanced search filters,1500,0.5,60,2
+AI summary assistant,2000,3,40,12

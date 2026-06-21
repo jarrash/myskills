@@ -1,0 +1,94 @@
+{
+  "product": "Productly",
+  "tagline": "Ship faster with less chaos",
+  "description": "Productly is the all-in-one workspace that keeps planning, building, and shipping in sync — so your team spends less time in status meetings and more time delivering.",
+  "primaryCta": { "label": "Start free", "href": "/signup" },
+  "secondaryCta": { "label": "Book a demo", "href": "/demo" },
+  "features": [
+    {
+      "title": "Lightning-fast planning",
+      "description": "Drag-and-drop roadmaps and sprints that update in real time across every team.",
+      "icon": "bolt"
+    },
+    {
+      "title": "Built-in automation",
+      "description": "Trigger workflows on any event so the busywork handles itself while you focus on real work.",
+      "icon": "spark"
+    },
+    {
+      "title": "Insightful analytics",
+      "description": "Velocity, burndown, and cycle-time dashboards that surface bottlenecks before they hurt.",
+      "icon": "chart"
+    },
+    {
+      "title": "Enterprise-grade security",
+      "description": "SOC 2 Type II, SSO, and granular permissions keep your data locked down and audit-ready.",
+      "icon": "shield"
+    },
+    {
+      "title": "Works everywhere",
+      "description": "Native apps for web, desktop, and mobile keep your team in flow wherever they are.",
+      "icon": "globe"
+    },
+    {
+      "title": "Ready in minutes",
+      "description": "Import from Jira, Trello, or a spreadsheet and be up and running before your next standup.",
+      "icon": "rocket"
+    }
+  ],
+  "pricing": [
+    {
+      "name": "Starter",
+      "price": "$0",
+      "period": "/mo",
+      "features": ["Up to 3 projects", "Unlimited tasks", "Community support"],
+      "cta": "Get started",
+      "href": "/signup"
+    },
+    {
+      "name": "Team",
+      "price": "$12",
+      "period": "/user/mo",
+      "featured": true,
+      "features": [
+        "Unlimited projects",
+        "Automation workflows",
+        "Advanced analytics",
+        "Priority support"
+      ],
+      "cta": "Start free trial",
+      "href": "/signup?plan=team"
+    },
+    {
+      "name": "Enterprise",
+      "price": "Custom",
+      "features": [
+        "SSO & SCIM provisioning",
+        "Dedicated success manager",
+        "Custom SLAs",
+        "Audit logs & data residency"
+      ],
+      "cta": "Contact sales",
+      "href": "/contact"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I try Productly before paying?",
+      "a": "Yes. The Starter plan is free forever, and every paid plan includes a 14-day trial with no credit card required."
+    },
+    {
+      "q": "How does migration work?",
+      "a": "Our importers pull projects, tasks, and history from Jira, Trello, Asana, and CSV files in a few clicks."
+    },
+    {
+      "q": "Is my data secure?",
+      "a": "We are SOC 2 Type II certified, encrypt data in transit and at rest, and support SSO and granular role-based access."
+    },
+    {
+      "q": "Do you offer discounts for non-profits?",
+      "a": "Yes — registered non-profits and educational institutions get 50% off any paid plan. Reach out to sales to apply."
+    }
+  ],
+  "theme": { "primary": "#0066CC" }
+}
