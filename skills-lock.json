@@ -6,6 +6,12 @@
       "sourceType": "github",
       "skillPath": "skills/pptx/SKILL.md",
       "computedHash": "6b8b859d26f93aa059c9870d1ab76b44ab69e3d6757ce4a03cc94cb760888073"
+    },
+    "foglamp-scan": {
+      "source": "a60cd880-foglampscan.skill",
+      "sourceType": "upload",
+      "skillPath": "foglamp-scan/SKILL.md",
+      "computedHash": "2a6cdb22f24950500415dbdcb81a04a5fb208427b0bf98089559859b664bea02"
     }
   }
 }
